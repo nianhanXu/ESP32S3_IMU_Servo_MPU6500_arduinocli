@@ -1,0 +1,26 @@
+#line 1 "D:\\2codeME\\imu\\ESP32S3_IMU_Servo_MPU6500\\.vscode\\c_cpp_properties.json"
+{
+  "configurations": [
+    {
+      "name": "ESP32-Arduino",
+      "compilerPath": "C:/Users/33585/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe",
+      "includePath": [
+        "C:/Users/33585/AppData/Local/Arduino15/packages/esp32/tools/**",
+        "C:/Users/33585/AppData/Local/Arduino15/packages/esp32/hardware/esp32/*/cores/**",
+        "C:/Users/33585/AppData/Local/Arduino15/packages/esp32/hardware/esp32/*/variants/**",
+        "${workspaceFolder}/**"
+      ],
+      "forcedInclude": [
+        "C:/Users/33585/AppData/Local/Arduino15/packages/esp32/hardware/esp32/*/cores/esp32/Arduino.h"
+      ],
+      "defines": [
+        "ARDUINO=10819",
+        "ARDUINO_ESP32_DEV"
+      ],
+      "cStandard": "gnu11",
+      "cppStandard": "gnu++17",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}

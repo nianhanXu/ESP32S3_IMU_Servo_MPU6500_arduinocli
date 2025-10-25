@@ -1,0 +1,4 @@
+#line 1 "D:\\2codeME\\imu\\ESP32S3_IMU_Servo_MPU6500\\.vscode\\settings.json"
+{
+    "clangd.arguments": ["--compile-commands-dir=${workspaceFolder}/build"],
+}
